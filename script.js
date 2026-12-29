@@ -430,7 +430,7 @@ if (!reduceMotion) {
     const all = [
       FIRAT_STAR,
       ...saved.map((w, i) => ({
-        author: saved.length === 1 ? "Defnem'in dileği" : `Defnem'in dileği #${i + 1}`,
+        author: saved.length === 1 ? "Defne'nin dileği" : `Defne'nin dileği #${i + 1}`,
         text: w.text,
         x: w.x,
         y: w.y,
@@ -463,7 +463,7 @@ if (!reduceMotion) {
       if (idx === 0 || (saved.length > 0 && idx === all.length - 1)) {
         const lbl = document.createElement('span');
         lbl.className = 'wish-star-label';
-        lbl.textContent = idx === 0 ? 'Fırat' : 'Defnem';
+        lbl.textContent = idx === 0 ? 'Fırat' : 'Defne';
         btn.appendChild(lbl);
       }
       btn.addEventListener('click', () => {
