@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#172b46">
+  <meta name="description" content="Defnem'e, Fırat'tan. 2026'dan 2027'ye bizim hikâyemiz.">
+  <title>2027'ye Hoş Geldin, Defnem</title>
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="tr_TR">
+  <meta property="og:site_name" content="Fırat ♡ Defnem">
+  <meta property="og:url" content="https://muhibbinin.github.io/defnem-2027/">
+  <meta property="og:title" content="2027'ye Hoş Geldin, Defnem">
+  <meta property="og:description" content="Defnem'e, Fırat'tan. 2026'nın en güzel hediyesi sendin, 2027'de de en güzel dileğim sen olacaksın.">
+  <meta property="og:image" content="https://muhibbinin.github.io/defnem-2027/assets/og-preview.jpg">
+  <meta property="og:image:secure_url" content="https://muhibbinin.github.io/defnem-2027/assets/og-preview.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="2027'ye Hoş Geldin, Defnem">
+  <meta name="twitter:description" content="Defnem'e, Fırat'tan. 2026'nın en güzel hediyesi sendin, 2027'de de en güzel dileğim sen olacaksın.">
+  <meta name="twitter:image" content="https://muhibbinin.github.io/defnem-2027/assets/og-preview.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="site-locked">
+  <div class="password-gate" id="passwordGate" role="dialog" aria-modal="true" aria-labelledby="gateTitle">
+    <div class="gate-card">
+      <div class="gate-mark">F <span>♡</span> D</div>
+      <p class="kicker">SADECE SANA AİT BİR YER</p>
+      <h1 id="gateTitle">Hoş geldin,<br><em>Ay Parçam.</em></h1>
+      <p>Kapıyı açmak için bizim tarihimizi yaz.</p>
+      <form id="passwordForm" novalidate>
+        <label class="sr-only" for="sitePassword">Şifre</label>
+        <input id="sitePassword" type="password" inputmode="numeric" autocomplete="off" maxlength="10" placeholder="•• •• ••" required>
+        <button type="submit">Aç <span>♡</span></button>
+        <p class="gate-error" id="gateError" aria-live="polite"></p>
+      </form>
+      <small>GG · AA · YY</small>
+    </div>
+  </div>
+
+  <div id="siteContent">
+    <div class="grain" aria-hidden="true"></div>
+    <div class="snow" aria-hidden="true"></div>
+    <div class="stars" id="stars" aria-hidden="true"></div>
+    <div class="fairy-lights" id="fairyLights" aria-hidden="true"></div>
+    <canvas class="fireworks" id="fireworks" aria-hidden="true"></canvas>
+    <header class="topbar">
+      <a class="monogram" href="#home" aria-label="Başa dön">F <span>♡</span> D</a>
+      <div class="top-actions">
+        <button class="sound-button" id="musicToggle" type="button" aria-pressed="false"><span class="sound-icon">♫</span><span id="musicLabel">Müziği başlat</span></button>
+        <button class="lights-button" id="lightsToggle" type="button" aria-pressed="false" title="Işıkları aç/kapat">✧ <span>Işıklar</span></button>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero" id="home">
+        <video class="hero-video" id="heroVideo" autoplay loop muted playsinline preload="auto" poster="assets/foto-06.jpg" aria-hidden="true">
+          <source src="assets/bizim-videomuz-2.mp4" type="video/mp4">
+        </video>
+        <div class="hero-shade"></div>
+        <div class="hero-content">
+          <p class="overline">2026 · 2027</p>
+          <h1>2027'ye Hoş Geldin,<br><em>Ceylan Gözlüm</em></h1>
+          <p class="hero-note">2026'nın en güzel hediyesi sendin,<br>2027'de de en güzel dileğim sen olacaksın.</p>
+          <p class="hero-note hero-note-small">Birlikte yazacağımız daha nice güzel hikâyelere…</p>
+          <a href="#story" class="hero-link">Hikâyemize başlayalım <span>↓</span></a>
+        </div>
+        <div class="hero-foot"><span>FIRAT'TAN, DEFNEM'E</span><span>19 NİSAN 2026 <b>♡</b></span></div>
+      </section>
+
+      <section class="counters" id="counters">
+        <div class="counter-card">
+          <p class="kicker">19 NİSAN'DAN BERİ</p>
+          <div class="counter-grid" id="together">
+            <div><b data-u="d">--</b><small>gün</small></div>
+            <div><b data-u="h">--</b><small>saat</small></div>
+            <div><b data-u="m">--</b><small>dakika</small></div>
+            <div><b data-u="s">--</b><small>saniye</small></div>
+          </div>
+          <p class="counter-note">Sevgili olduğumuz günden beri.</p>
+        </div>
+      </section>
+
+      <section class="story section-pad" id="story">
+        <div class="section-heading">
+          <p class="kicker">BİZİM HİKÂYEMİZ</p>
+          <h2>Her şey bir tabak<br><em>mantıyla başladı.</em></h2>
+        </div>
+        <ol class="timeline">
+          <li class="tl-item">
+            <span class="tl-dot"></span>
+            <div class="tl-body">
+              <p class="tl-tag">İLK TANIŞMA</p>
+              <h3>Mantı</h3>
+              <p>O gün mantı yemeye iyi ki gelmişim. Sıradan bir gün sanıp gelmiştim ama seni tanıyınca her şey değişti. O günün hayatımın en güzel başlangıcı olacağını hiç bilmiyordum güzelim.</p>
+            </div>
+          </li>
+          <li class="tl-item">
+            <span class="tl-dot"></span>
+            <div class="tl-body">
+              <p class="tl-tag">İLK BULUŞMA</p>
+              <h3>Göl karşısında</h3>
+              <p>Yanında otururken içim hem çok rahattı hem de garip bir heyecanım vardı. Seninle konuşurken zamanın nasıl geçtiğini hiç anlamadım, sadece o an hiç bitmesin istedim.</p>
+            </div>
+          </li>
+          <li class="tl-item tl-main">
+            <span class="tl-dot"></span>
+            <div class="tl-body">
+              <p class="tl-tag">19 NİSAN 2026</p>
+              <h3>Müze</h3>
+              <p>Tatilden döndüğümde seni görmek için can atıyordum. İlk date'imiz müzede o kadar güzel geçti ki, günün nasıl bittiğini anlamadım.</p>
+            </div>
+          </li>
+        </ol>
+      </section>
+
+      <section class="anilar" id="anilar">
+        <div class="anilar-card">
+          <span class="deco d1" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M10 18h24v10a10 10 0 0 1-10 10h-4a10 10 0 0 1-10-10z"/><path d="M34 21h3a4 4 0 0 1 0 8h-3"/><path d="M17 8c0 3 3 3 3 6M25 8c0 3 3 3 3 6"/></svg></span>
+          <span class="deco d2" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M24 12c-4-3-10-3-16-2v26c6-1 12-1 16 2 4-3 10-3 16-2V10c-6-1-12-1-16 2zM24 12v26"/></svg></span>
+          <span class="deco d3" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="24" cy="31" r="9"/><path d="M19 23C15 11 17 5 20 5s4 8 3 18M29 23c4-12 2-18-1-18s-4 8-3 18"/><circle cx="21" cy="30" r=".8" fill="currentColor"/><circle cx="27" cy="30" r=".8" fill="currentColor"/></svg></span>
+          <span class="deco d4" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="10" y="8" width="28" height="32" rx="3"/><path d="M10 18h28M10 29h28M19 8v32M29 8v32"/></svg></span>
+          <p class="kicker">KÜÇÜK ANILARIMIZ</p>
+          <h2>“Aşkım bak,<br><em>bunlar demir kullanıyormuş.”</em></h2>
+          <p>Müzede sana antik çağları anlatıyordum, sergileri geziyorduk. Sonra Demir Çağı bölümüne geldik. Girişte büyük harflerle DEMİR ÇAĞI yazıyor, eserlerin yanındaki yazılarda da öyle, bölüm de çok uzun.</p>
+          <p>Sen bir süre baktın, sonra durdun ve “Aşkım bak bunlar demir kullanıyormuş” dedin. Çok güldüm. Hâlâ aklıma gelince gülüyorum.</p>
+        </div>
+      </section>
+
+      <section class="memories section-pad" id="photos">
+        <div class="section-heading">
+          <p class="kicker">FOTOĞRAFLAR</p>
+          <h2>Bizden<br><em>kareler.</em></h2>
+          <p>Büyütmek için dokunabilirsin.</p>
+        </div>
+
+        <div class="photo-wall" id="photoWall">
+          <button class="photo-tile tile-land tile-01" data-full="assets/foto-01.jpg" aria-label="Fotoğrafı büyüt"><img src="assets/foto-01.jpg" alt="Fırat ve Defnem"></button>
+          <button class="photo-tile tile-land tile-02" data-full="assets/foto-02.jpg" aria-label="Fotoğrafı büyüt"><img src="assets/foto-02.jpg" alt="Fırat ve Defnem"></button>
+
+          <button class="photo-tile tile-wide tile-03" data-full="assets/foto-03.jpg" aria-label="Fotoğrafı büyüt"><img src="assets/foto-03.jpg" alt="Defnem"></button>
+
+          <button class="photo-tile tile-port tile-07" data-full="assets/foto-07.jpg" aria-label="Fotoğrafı büyüt"><img src="assets/foto-07.jpg" alt="Defnem çiçekle"></button>
+          <button class="photo-tile tile-port tile-08" data-full="assets/foto-08.jpg" aria-label="Fotoğrafı büyüt"><img src="assets/foto-08.jpg" alt="Defnem"></button>
+          <button class="photo-tile tile-port tile-11" data-full="assets/foto-11.jpg" aria-label="Fotoğrafı büyüt"><img src="assets/foto-11.jpg" alt="Gece manzarası"></button>
+          <button class="photo-tile tile-port tile-12" data-full="assets/foto-12.jpg" aria-label="Fotoğrafı büyüt"><img src="assets/foto-12.jpg" alt="Ayakkabılarımız"></button>
+
+          <button class="photo-tile tile-tall tile-04" data-full="assets/foto-04.jpg" aria-label="Fotoğrafı büyüt"><img src="assets/foto-04.jpg" alt="Kedi"></button>
+          <button class="photo-tile tile-tall tile-05" data-full="assets/foto-05.jpg" aria-label="Fotoğrafı büyüt"><img src="assets/foto-05.jpg" alt="Fırat ve Defnem"></button>
+
+          <button class="photo-tile tile-pano tile-09" data-full="assets/foto-09.jpg" aria-label="Fotoğrafı büyüt"><img src="assets/foto-09.jpg" alt="Kolaj"></button>
+          <button class="photo-tile tile-pano tile-10" data-full="assets/foto-10.jpg" aria-label="Fotoğrafı büyüt"><img src="assets/foto-10.jpg" alt="Kolaj"></button>
+        </div>
+
+        <div class="lightbox" id="lightbox" aria-hidden="true">
+          <button id="lightboxClose" aria-label="Kapat">×</button>
+          <img id="lightboxImage" src="" alt="Büyütülmüş fotoğraf">
+        </div>
+      </section>
+
+      <section class="video-section section-pad" id="videos">
+        <div class="video-sky" aria-hidden="true"></div>
+        <div class="video-glow" aria-hidden="true"></div>
+        <div class="video-inner">
+          <div class="video-copy">
+            <p class="kicker">HAREKETLİ ANILAR</p>
+            <h2>Sesin, gülüşün,<br><em>o anın kendisi.</em></h2>
+            <p>Bazı anlar fotoğrafa sığmıyor balım; bu iki videoyu ne zaman açsam yine o güne dönüyorum.</p>
+          </div>
+          <div class="video-grid">
+            <figure class="video-wrap video-portrait">
+              <video class="memory-video" controls playsinline preload="metadata" poster="assets/foto-02.jpg">
+                <source src="assets/bizim-videomuz-1.mp4" type="video/mp4">
+                Tarayıcınız video oynatmayı desteklemiyor.
+              </video>
+              <figcaption><span>01</span>en tatlı hâlimiz ♡</figcaption>
+            </figure>
+            <figure class="video-wrap video-landscape">
+              <video class="memory-video" controls playsinline preload="metadata" poster="assets/foto-06.jpg">
+                <source src="assets/bizim-videomuz-2.mp4" type="video/mp4">
+                Tarayıcınız video oynatmayı desteklemiyor.
+              </video>
+              <figcaption><span>02</span>o akşamdan, gülüşün…</figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <section class="letter-section" id="letter">
+        <div class="letter-heading"><p class="kicker">SANA ÖZEL</p><h2>Ay <em>Parçam.</em></h2><p>Zarfa dokun.</p></div>
+        <button class="envelope" id="envelope" type="button" aria-expanded="false" aria-controls="letterContent"><span class="env-back"></span><span class="env-paper"><b>Defnem'e</b><small>Fırat</small></span><span class="env-flap"></span><span class="env-heart">♥</span></button>
+        <p class="envelope-hint" id="envelopeHint">Mektubu açmak için dokun.</p>
+        <article class="letter-content" id="letterContent" aria-hidden="true">
+          <p class="letter-date">31 ARALIK 2026</p>
+          <h3>Defnem,</h3>
+          <p>Yıl bitmek üzere, ben de sana yazmak istedim balım. Karşında konuşurken her şeyi anlatamıyorum, yazınca daha rahat oluyor.</p>
+          <p>Seni her gördüğümde ya da sana sarıldığımda kalbim küt küt atıyor güzelim. Kokun da dünyadaki en güzel şeylerden biri.</p>
+          <p>Mantı yediğimiz günden bu yana çok şey oldu. Tatilden dönüp seni görmek için can attığım günü, müzede geçen ilk date'imizi hiç unutmayacağım.</p>
+          <p>Muhteşem bir ihtimalsin. Gökyüzüne dokunmak gibi, tüm maviliklerin benim olması gibi.</p>
+          <p>Seni mutlu etmek istiyorum ömrüm, en çok bunu istiyorum. Bazen hata yapabilirim ama düzeltmeye çalışırım, sana iyi gelmeyi bırakmam.</p>
+          <p>Seninle yeni yerler görmek, güzel şeyler yemek, birlikte bir sürü anı biriktirmek istiyorum canım. Nice yıllar böyle geçsin.</p>
+          <p>Hayatımda çok önemli bir yerin var Defnem. Bunu bilmeni istedim.</p>
+          <p>Yeni yılımız kutlu olsun ceylan gözlüm.</p>
+          <p class="letter-sign">Seni çok seviyorum,<br><b>Fırat</b> <span>♡</span></p>
+        </article>
+      </section>
+
+      <section class="flowers-section" id="flowers">
+        <div class="flower-intro">
+          <p class="kicker">GİZLİ SÜRPRİZ</p>
+          <h2>Sevdiğin<br><em>altı çiçek.</em></h2>
+          <p>Hepsini buraya koydum. Her birinin altında küçük bir not var. Altısını da okuyunca bir şey daha açılacak.</p>
+          <button id="bloomAll" class="bloom-button" type="button">Çiçekleri aç <span>✿</span></button>
+        </div>
+        <div class="flower-garden">
+          <button class="flower-card peony" type="button" aria-label="Şakayık" data-msg="Şakayık mutluluğun ve ömürlük sevginin çiçeğiymiş güzelim. Hayatıma girdiğin günden beri benim en büyük şansım sensin, yeni yılda da hep yüzün gülsün balım."><span class="flower-drawing"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><b></b></span><strong>Şakayık</strong></button>
+          <button class="flower-card lily" type="button" aria-label="Zambak" data-msg="Zambağın kokusu odaya girince hemen belli eder kendini. Senin kokun da bende hep öyle kalıyor balım, sarıldıktan sonra bile."><span class="flower-drawing"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><b></b></span><strong>Zambak</strong></button>
+          <button class="flower-card lilium" type="button" aria-label="Lilyum" data-msg="Lilyum huzuru ve güzel başlangıçları anlatır ömrüm. Senin yanında hissettiğim o dinginliği başka hiçbir yerde bulamıyorum, 2027 de bize hep böyle huzur getirsin canım."><span class="flower-drawing"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><b></b></span><strong>Lilyum</strong></button>
+          <button class="flower-card orchid" type="button" aria-label="Orkide" data-msg="Orkide nadir ve çok özel bir çiçek derler, tıpkı senin gibi güzelim. Her hâlinle, bakışlarınla gözümde o kadar ayrı bir yerin var ki bunu tarif bile edemiyorum ömrüm."><span class="flower-drawing"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><b></b></span><strong>Orkide</strong></button>
+          <button class="flower-card daisy" type="button" aria-label="Papatya" data-msg="Papatya saf sevginin ve içtenliğin çiçeği balım. Yapraklarına bakıp fal açmaya hiç gerek yok, çünkü seni ne kadar çok sevdiğimi zaten her gün hissettirmek istiyorum canım."><span class="flower-drawing"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><b></b></span><strong>Papatya</strong></button>
+          <button class="flower-card rose" type="button" aria-label="Gül" data-msg="Gül deyince hep aklıma sen geliyorsun. Bir gül almak kolay ama asıl mesele her gün yanında olabilmek, ben onu başarmaya çalışıyorum ömrüm. Seni seviyorum Defnem."><span class="flower-drawing"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><b></b></span><strong>Gül</strong></button>
+        </div>
+        <p class="flower-note" id="flowerNote" aria-live="polite">Bir çiçeğe dokun.</p>
+        <div class="flower-message" id="flowerMessage" aria-live="polite">
+          <h3 id="flowerMessageTitle"></h3>
+          <p id="flowerMessageText"></p>
+        </div>
+        <div class="secret-box" id="secretBox">
+          <p class="secret-progress" id="secretProgress">Altı çiçeği de açınca bir sürpriz var… (0/6)</p>
+          <button class="secret-envelope" id="secretOpen" type="button" disabled>
+            <span>✉</span> Gizli not
+          </button>
+          <div class="secret-letter" id="secretLetter">
+            <p>Buraya kadar tek tek açıp geldiysen, sana mektuba bile tam sığdıramadığım bir şey söylemek istiyorum balım.</p>
+            <p>Hayatım seninle gerçekten değişti. Eskiden günler sıradan geçip giderdi, şimdi sabah uyanınca bile aklımda ilk sen varsın. Sesini duymak, gözlerine bakmak, elini tutmak… Bana ne kadar iyi geldiğini bazen kelimelerle anlatamıyorum güzelim.</p>
+            <div class="wish-sky-wrap" id="wishSkyWrap">
+              <p class="wish-sky-kicker">2027 GÖKYÜZÜMÜZ</p>
+              <div class="wish-sky" id="wishSky" aria-label="2027 dilek gökyüzü">
+                <div class="wish-bg-stars" id="wishBgStars" aria-hidden="true"></div>
+                <svg class="wish-constellation" id="wishConstellation" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"></svg>
+                <div class="wish-star-layer" id="wishStarLayer"></div>
+                <div class="wish-bubble" id="wishBubble" aria-live="polite">
+                  <strong id="wishBubbleAuthor">Fırat'ın yıldızı</strong>
+                  <p id="wishBubbleText">Nice birlikte yıllara güzelim benim. Seni çooook seviyorum ve hep seveceğim. İyi ki varsın, iyi ki benimsin.</p>
+                </div>
+              </div>
+              <form class="wish-form" id="wishForm">
+                <label class="sr-only" for="wishInput">2027 dileğin</label>
+                <input id="wishInput" type="text" maxlength="160" autocomplete="off" placeholder="2027 için bir dilek yaz balım…" required>
+                <button type="submit">Gökyüzüne bırak <span>✦</span></button>
+              </form>
+              <p class="wish-reply" id="wishReply" aria-live="polite">Gökyüzündeki yıldıza dokun, sonra kendi dileğini bırak.</p>
+            </div>
+            <p>Sana balım, canım, güzelim, ömrüm diyorum ya; bunları alışkanlıktan söylemiyorum. Gerçekten her birini içimden gelerek, sana bakarken kalbim dolduğu için söylüyorum.</p>
+            <p>Ne yaşarsak yaşayalım, ne kadar yorulursak yorulalım, dönüp sarılacağım yer hep sen ol istiyorum ömrüm. 2027'ye girerken tek isteğim elini hiç bırakmamak. Seni her şeyden çok seviyorum Defnem.</p>
+            <p class="secret-sign">Fırat ♡</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="tree-section" id="tree">
+        <div class="tree-sky" aria-hidden="true"></div>
+        <div class="tree-intro">
+          <p class="kicker">2027 İÇİN</p>
+          <h2>Yeni yıl,<br><em>yeni anılar.</em></h2>
+          <p>Işıkları yak, süslere dokun.</p>
+          <button class="bloom-button" id="treeLights" type="button">Işıkları yak <span>✦</span></button>
+        </div>
+        <div class="tree-stage" id="treeStage">
+          <svg class="tree-svg" viewBox="0 0 300 400" aria-hidden="true">
+            <defs>
+              <linearGradient id="treeGreen" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0" stop-color="#2f6b55"/>
+                <stop offset="1" stop-color="#17392f"/>
+              </linearGradient>
+            </defs>
+            <rect x="138" y="350" width="24" height="40" rx="3" fill="#5b3a29"/>
+            <polygon points="150,150 40,265 260,265" fill="url(#treeGreen)"/>
+            <polygon points="150,90 55,190 245,190" fill="url(#treeGreen)"/>
+            <polygon points="150,40 70,125 230,125" fill="url(#treeGreen)"/>
+            <polygon points="150,200 20,355 280,355" fill="url(#treeGreen)"/>
+            <polygon class="tree-star" points="150,12 156,30 175,30 160,41 166,59 150,48 134,59 140,41 125,30 144,30" fill="#f5d27a"/>
+          </svg>
+          <div class="tree-bulbs" id="treeBulbs"></div>
+          <button class="ornament o1" type="button" aria-label="Süs 1" data-title="Yeni yerler" data-msg="2027'de seninle yeni yerler görmek istiyorum."></button>
+          <button class="ornament o2" type="button" aria-label="Süs 2" data-title="Mutluluk" data-msg="Seni daha çok mutlu etmek istiyorum ömrüm."></button>
+          <button class="ornament o3" type="button" aria-label="Süs 3" data-title="Anılar" data-msg="Yeni anılar biriktirelim. Demir Çağı gibi, yıllar sonra anlatıp güldüğümüz."></button>
+          <button class="ornament o4" type="button" aria-label="Süs 4" data-title="Birlikte" data-msg="Bunu güzel şekilde sürdürmek istiyorum. İyi günde de kötü günde de yanındayım."></button>
+          <button class="ornament o5" type="button" aria-label="Süs 5" data-title="Yemek" data-msg="Yeni yerlerde yeni yemekler deneyelim. Çiğ köfteyi de unutmayalım."></button>
+          <button class="ornament o6" type="button" aria-label="Süs 6" data-title="Dilek" data-msg="Sağlıklı ol, huzurlu ol, gülümsemen hiç eksilmesin."></button>
+          <button class="ornament o7" type="button" aria-label="Süs 7" data-title="Söz" data-msg="Seni dinleyeceğim, anlamaya çalışacağım."></button>
+          <button class="ornament o8" type="button" aria-label="Süs 8" data-title="Sen" data-msg="2027'de de en güzel dileğim sensin balım."></button>
+        </div>
+        <div class="tree-note" id="treeNote" aria-live="polite">
+          <h3 id="treeNoteTitle">Bir süse dokun</h3>
+          <p id="treeNoteText">2027 için bir not çıkacak.</p>
+        </div>
+      </section>
+
+      <section class="ending">
+        <div class="ending-glow"></div>
+        <p class="kicker">2027</p>
+        <h2>2026'nın bana<br>en güzel hediyesi<br><em>sensin.</em></h2>
+        <p>2027'de de yanımda ol balım. Seninle yeni yerler görmek, güzel yemekler yemek, yeni anılar biriktirmek istiyorum. İyi günde de zor günde de elini bırakmak istemiyorum.</p>
+        <p>Seni mutlu etmek benim için en güzel şey, bunu hep yapmak istiyorum ömrüm. Bu yıl hayatımın en güzel yıllarından biri oldu ve sebebi sensin. Gelecek yıllar da seninle geçsin güzelim.</p>
+        <p>İyi ki varsın, iyi ki benimsin canım.</p>
+        <div class="ending-sign">FIRAT <span>♡</span> DEFNEM</div>
+        <div class="ending-year">2027</div>
+      </section>
+    </main>
+    <footer><span>Bizim hikâyemiz</span><span>Fırat'tan Defnem'e · 2027 ♡</span></footer>
+
+    <audio id="backgroundMusic" loop preload="auto" src="assets/defne-icin-melodi.wav"></audio>
+    <script src="script.js"></script>
+  </div>
+</body>
+</html>
