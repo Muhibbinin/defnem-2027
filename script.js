@@ -306,7 +306,18 @@ if (!reduceMotion) {
     parts.forEach(p => { ctx.fillStyle = `hsla(${p.hue},95%,68%,${p.life})`; ctx.beginPath(); ctx.arc(p.x, p.y, 2, 0, 7); ctx.fill(); });
     if (t < endAt || parts.length) requestAnimationFrame(frame); else { running = false; ctx.clearRect(0, 0, canvas.width, canvas.height); }
   }
+  const banner = document.getElementById('fireworksBanner');
+  let bannerTimer = null;
   window.launchFireworks = () => {
+    if (banner) {
+      banner.classList.add('show');
+      banner.setAttribute('aria-hidden', 'false');
+      if (bannerTimer) window.clearTimeout(bannerTimer);
+      bannerTimer = window.setTimeout(() => {
+        banner.classList.remove('show');
+        banner.setAttribute('aria-hidden', 'true');
+      }, 5500);
+    }
     if (reduceMotion) return;
     endAt = performance.now() + 12000;
     burst(); burst();
