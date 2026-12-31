@@ -27,10 +27,37 @@ passwordForm.addEventListener('submit', async event => {
     return;
   }
   gateError.textContent = '';
-  passwordGate.classList.add('gate-leaving');
-  document.body.classList.remove('site-locked');
   if (heroVideo && !reduceMotion) heroVideo.play().catch(() => {});
-  window.setTimeout(() => passwordGate.remove(), 500);
+  if (!reduceMotion) {
+    passwordGate.classList.add('gate-unlocking');
+    const rect = gateCard.getBoundingClientRect();
+    const cx = rect.left + rect.width / 2;
+    const cy = rect.top + rect.height / 2;
+    const glyphs = ['✦', '✧', '✦'];
+    for (let i = 0; i < 24; i++) {
+      const sp = document.createElement('span');
+      sp.className = 'gate-spark';
+      sp.textContent = glyphs[i % glyphs.length];
+      const angle = (Math.PI * 2 * i) / 24 + (Math.random() - 0.5) * 0.25;
+      const dist = 95 + Math.random() * 125;
+      sp.style.left = `${cx}px`;
+      sp.style.top = `${cy}px`;
+      sp.style.fontSize = `${12 + Math.random() * 10}px`;
+      sp.style.setProperty('--dx', `${Math.cos(angle) * dist}px`);
+      sp.style.setProperty('--dy', `${Math.sin(angle) * dist}px`);
+      document.body.appendChild(sp);
+      window.setTimeout(() => sp.remove(), 1000);
+    }
+    window.setTimeout(() => {
+      passwordGate.classList.add('gate-leaving');
+      document.body.classList.remove('site-locked');
+    }, 220);
+    window.setTimeout(() => passwordGate.remove(), 950);
+  } else {
+    passwordGate.classList.add('gate-leaving');
+    document.body.classList.remove('site-locked');
+    window.setTimeout(() => passwordGate.remove(), 500);
+  }
   try {
     await backgroundMusic.play();
     musicToggle.setAttribute('aria-pressed', 'true');
