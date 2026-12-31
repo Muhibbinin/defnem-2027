@@ -525,3 +525,14 @@ if (!reduceMotion) {
     }, 950);
   });
 })();
+
+
+// ===== v8: kapanis 2027 kutla butonu =====
+const celebrateBtn = document.getElementById('celebrateBtn');
+if (celebrateBtn) {
+  celebrateBtn.addEventListener('click', () => {
+    document.body.classList.add('new-year');
+    if (window.launchFireworks) window.launchFireworks();
+    celebrateBtn.innerHTML = 'Mutlu yıllar 2027 <span>♡</span>';
+  });
+}
