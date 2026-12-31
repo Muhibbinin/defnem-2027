@@ -522,3 +522,13 @@ body.new-year .hero h1 em{color:#f5d27a}
   .ending{min-height:500px;padding:85px 22px 100px}
   .ending .ending-pines{height:68px}
 }
+
+
+/* ===== v8: havai fisek kutlama yazisi ===== */
+.fireworks-banner{position:fixed;inset:0;z-index:66;display:grid;place-items:center;padding:24px;pointer-events:none;opacity:0;transition:opacity .7s ease}
+.fireworks-banner.show{opacity:1}
+.fireworks-banner-inner{text-align:center;padding:28px 36px;border-radius:12px;background:radial-gradient(ellipse at center,#0d1f38cc 0%,#0d1f3800 75%);transform:scale(.92);transition:transform .8s cubic-bezier(.2,.8,.2,1)}
+.fireworks-banner.show .fireworks-banner-inner{transform:scale(1)}
+.fireworks-banner span{display:block;font-size:11px;letter-spacing:4px;color:#f5d27a;margin-bottom:10px;text-shadow:0 0 14px #f5d27a}
+.fireworks-banner strong{display:block;font:400 clamp(32px,6vw,64px)/1.12 var(--serif);color:#fff8ea;text-shadow:0 0 26px #f5d27a88,0 4px 26px #071222ee}
+.fireworks-banner em{color:#f5d27a;font-weight:400}
