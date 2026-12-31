@@ -532,3 +532,16 @@ body.new-year .hero h1 em{color:#f5d27a}
 .fireworks-banner span{display:block;font-size:11px;letter-spacing:4px;color:#f5d27a;margin-bottom:10px;text-shadow:0 0 14px #f5d27a}
 .fireworks-banner strong{display:block;font:400 clamp(32px,6vw,64px)/1.12 var(--serif);color:#fff8ea;text-shadow:0 0 26px #f5d27a88,0 4px 26px #071222ee}
 .fireworks-banner em{color:#f5d27a;font-weight:400}
+
+
+/* ===== v8: sifre ekrani acilis parilti gecisi ===== */
+.gate-card{transition:transform .65s cubic-bezier(.2,.8,.2,1),box-shadow .45s ease,border-color .45s ease,opacity .55s ease}
+.password-gate.gate-unlocking .gate-card{border-color:#f5d27acc;box-shadow:0 0 42px #f5d27a88,0 28px 90px #08152666;transform:scale(1.03)}
+.password-gate.gate-leaving{transition:opacity .65s ease}
+.password-gate.gate-leaving .gate-card{transform:scale(1.07);opacity:0}
+.gate-spark{position:fixed;z-index:1010;pointer-events:none;color:#f5d27a;text-shadow:0 0 10px #f5d27a,0 0 20px #ffe8a888;animation:gate-burst .95s cubic-bezier(.16,.84,.44,1) forwards}
+@keyframes gate-burst{
+  0%{opacity:0;transform:translate(-50%,-50%) scale(.4) rotate(0deg)}
+  20%{opacity:1}
+  100%{opacity:0;transform:translate(calc(-50% + var(--dx)),calc(-50% + var(--dy))) scale(1.15) rotate(110deg)}
+}
